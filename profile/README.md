@@ -54,13 +54,13 @@ A lightweight process manager and init system designed as a lean, low-overhead a
 ## 4. Why Cudane?
 
 * **Minimalism & Performance:** Uncompromising focus on clean codebases, static optimizations, and stripping unnecessary dynamic dependencies.
-* **Modern Toolchain Standards:** Leveraging modern, compiled technology stacks including C++, Zig, and Clang/LLVM alongside `musl-libc`.
-* **Software Freedom:** Full commitment to open-source and public domain distribution (e.g., Unlicense), ensuring zero friction for community reuse, auditability, and modification.
+* **Modern Toolchain Standards:** Leveraging modern, compiled stacks including Rust and Clang/LLVM alongside `musl-libc`.
+* **Software Freedom:** Full commitment to open-source and public domain distribution (Unlicense), ensuring zero friction for community reuse, auditability, and modification.
 
 ---
 
 ## 5. Roadmap
 
-1. **Domain Provisioning:** Official deployment and launch of `cudane.org` as the foundation's primary web portal.
+1. **Domain Provisioning:** Official deployment and launch of `cudane.org` as the foundation's webite.
 2. **Infrastructure Expansion:** Establishing central distribution mirrors, build artifact channels, and project documentation under dedicated subdomains (`cudane.cudane.org`).
 3. **Community Growth:** Inviting contributions from open-source developers focused on independent systems architecture and toolchain optimization.
