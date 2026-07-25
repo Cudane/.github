@@ -9,30 +9,19 @@
 
 ---
 
-## 1. Vision & Mission
-
-### Vision
 To establish an independent, lightweight, and modern software ecosystem that redefines operating system interaction and open-source software by delivering high-performance, fully transparent, and bloat-free engineering solutions.
 
-### Mission
 To incubate, sustain, and advance innovative software projects tailored for developers and power users. Mapuse Foundation acts as a non-profit organizational umbrella that guarantees software continuity under free and public-domain licensing, devoid of commercial constraints or administrative overhead.
-
----
-
-## 2. Organizational Architecture
 
 **Mapuse** serves as the central governing body for all hosted packages, core system utilities, and operating system distributions. The foundation embraces open-development workflows while ensuring the intellectual integrity and community accessibility of its software repositories.
 
-
 ---
 
-## 3. Projects
-
-### 1. Cudane Operating System (Cudane Linux)
+### 1. Cudane
 * **Overview:** An independent, built-from-scratch Linux distribution engineered for minimalism, high throughput, and developer-centric desktop customizability.
 * **Architecture:** Employs a clean, unified system hierarchy (`/system`) to eradicate historical path fragmentation present in traditional distributions.
 
-### 2. Outsider (`OUS`) Build Engine
+### 2. Outsider (`ous`) Build Engine
 * **Overview:** A specialized package management and build engine.
 * **Key Features:**
   * Full static linking (`-static`) and link-time optimization (`-flto=full`) enablement.
