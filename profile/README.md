@@ -9,10 +9,6 @@
 
 ---
 
-To establish an independent, lightweight, and modern software ecosystem that redefines operating system interaction and open-source software by delivering high-performance, fully transparent, and bloat-free engineering solutions.
-
-To incubate, sustain, and advance innovative software projects tailored for developers and power users. Mapuse Foundation acts as a non-profit organizational umbrella that guarantees software continuity under free and public-domain licensing, devoid of commercial constraints or administrative overhead.
-
 **Mapuse** serves as the central governing body for all hosted packages, core system utilities, and operating system distributions. The foundation embraces open-development workflows while ensuring the intellectual integrity and community accessibility of its software repositories.
 
 ---
@@ -21,7 +17,7 @@ To incubate, sustain, and advance innovative software projects tailored for deve
 * **Overview:** An independent, built-from-scratch Linux distribution engineered for minimalism, high throughput, and developer-centric desktop customizability.
 * **Architecture:** Employs a clean, unified system hierarchy (`/system`) to eradicate historical path fragmentation present in traditional distributions.
 
-### 2. Outsider (`ous`) Build Engine
+### 2. MCX Package Manager + Outsider (`ous`) Build Engine
 * **Overview:** A specialized package management and build engine.
 * **Key Features:**
   * Full static linking (`-static`) and link-time optimization (`-flto=full`) enablement.
@@ -36,7 +32,7 @@ A lightweight process manager and init system designed as a lean, low-overhead a
 * **Overview:** An interactive Terminal User Interface (TUI) command shell built in **Rust**, delivering a responsive and modern command-line experience.
 
 ### 5. Cetch System Information Utility
-* **Overview:** A fast system information display tool written in **C++**, designed to showcase runtime metrics and distribution branding with clean visual formatting.
+* **Overview:** A fast system information display tool written in **Rust**, designed to showcase runtime metrics and distribution branding with clean visual formatting.
 
 ---
 
