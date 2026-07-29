@@ -49,3 +49,8 @@ A lightweight process manager and init system designed as a lean, low-overhead a
 1. **Domain Provisioning:** Official deployment and launch of `cudane.org` as the foundation's webite.
 2. **Infrastructure Expansion:** Establishing central distribution mirrors, build artifact channels, and project documentation under dedicated subdomains (`cudane.cudane.org`).
 3. **Community Growth:** Inviting contributions from open-source developers focused on independent systems architecture and toolchain optimization.
+
+---
+
+## 6. License
+**MIT License** ─ See [[**`LICENSE`**](https://github.com/Mapuse/.github/blob/profile/LICENSE)] for More Details.
