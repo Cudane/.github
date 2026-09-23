@@ -1,15 +1,15 @@
 ```shell
-███╗   ███╗ █████╗ ██████╗ ██╗   ██╗███████╗███████╗
-████╗ ████║██╔══██╗██╔══██╗██║   ██║██╔════╝██╔════╝
-██╔████╔██║███████║██████╔╝██║   ██║███████╗█████╗  
-██║╚██╔╝██║██╔══██║██╔═══╝ ██║   ██║╚════██║██╔══╝  
-██║ ╚═╝ ██║██║  ██║██║     ╚██████╔╝███████║███████╗
-╚═╝     ╚═╝╚═╝  ╚═╝╚═╝      ╚═════╝ ╚══════╝╚══════╝
+ ██████╗██╗   ██╗██████╗  █████╗ ███╗   ██╗███████╗
+██╔════╝██║   ██║██╔══██╗██╔══██╗████╗  ██║██╔════╝
+██║     ██║   ██║██║  ██║███████║██╔██╗ ██║█████╗  
+██║     ██║   ██║██║  ██║██╔══██║██║╚██╗██║██╔══╝  
+╚██████╗╚██████╔╝██████╔╝██║  ██║██║ ╚████║███████╗
+ ╚═════╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝
 ```
 
 ---
 
-**Mapuse** serves as the central governing body for all hosted packages, core system utilities, and operating system distributions. The foundation embraces open-development workflows while ensuring the intellectual integrity and community accessibility of its software repositories.
+The **Cudane** foundation embraces open-development workflows while ensuring the intellectual integrity and community accessibility of its software repositories.
 
 ---
 
@@ -53,4 +53,4 @@ A lightweight process manager and init system designed as a lean, low-overhead a
 ---
 
 ## 6. License
-**MIT License** ─ See [[**`LICENSE`**](https://github.com/Mapuse/.github/blob/profile/LICENSE)] for More Details.
+**MIT License** ─ See [[**`LICENSE`**](https://github.com/Cudane/.github/blob/profile/LICENSE)] for More Details.
