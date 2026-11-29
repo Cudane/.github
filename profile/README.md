@@ -9,44 +9,20 @@ The **Cudane** foundation embraces open-development workflows while ensuring the
 
 ---
 
-### 1. Cudane
-* **Overview:** An independent, built-from-scratch Linux distribution engineered for minimalism, high throughput, and developer-centric desktop customizability.
-* **Architecture:** Employs a clean, unified system hierarchy (`/system`) to eradicate historical path fragmentation present in traditional distributions.
-
-### 2. MCX Package Manager + Outsider (`ous`) Build Engine
-* **Overview:** A specialized package management and build engine.
-* **Key Features:**
-  * Full static linking (`-static`) and link-time optimization (`-flto=full`) enablement.
-  * Two-phase dependency analyzer (Dynamic Symbol Parsing + `ldd`) for discovering `dlopen()` shared objects.
-  * Multi-library package consolidation.
-  * Bounded isolation and resumable build state management (`.state.json`).
-
-### 3. Cesar Init System
-A lightweight process manager and init system designed as a lean, low-overhead alternative to monolithic init daemons, ensuring rapid boot sequences and minimal RAM consumption.
-
-### 4. Context Shell
-* **Overview:** An interactive Terminal User Interface (TUI) command shell built in **Rust**, delivering a responsive and modern command-line experience.
-
-### 5. Cetch System Information Utility
-* **Overview:** A fast system information display tool written in **Rust**, designed to showcase runtime metrics and distribution branding with clean visual formatting.
-
----
-
-## 4. Why Cudane?
+## It means there's something focused on this project
 
 * **Minimalism & Performance:** Uncompromising focus on clean codebases, static optimizations, and stripping unnecessary dynamic dependencies.
-* **Modern Toolchain Standards:** Leveraging modern, compiled stacks including Rust and Clang/LLVM alongside `musl-libc`.
-* **Software Freedom:** Full commitment to open-source and public domain distribution (Unlicense), ensuring zero friction for community reuse, auditability, and modification.
+* **Modern Toolchain Standards:** Leveraging modern, compiled stacks including [[**`Rust`**](https://rust-lang.org)] as the primary language of the project.
 
 ---
 
-## 5. Roadmap
+## Roadmap
 
-1. **Domain Provisioning:** Official deployment and launch of `cudane.org` as the foundation's webite.
-2. **Infrastructure Expansion:** Establishing central distribution mirrors, build artifact channels, and project documentation under dedicated subdomains (`cudane.cudane.org`).
+1. **Getting a Domain:** Official deployment and launch with the foundation's website.
+2. **Expansion:** Establishing central distribution mirrors, build artifact channels, and project documentation under dedicated subdomains.
 3. **Community Growth:** Inviting contributions from open-source developers focused on independent systems architecture and toolchain optimization.
 
 ---
 
-## 6. License
+## License
 **MIT License** ─ See [[**`LICENSE`**](https://github.com/Cudane/.github/blob/profile/LICENSE)] for More Details.
